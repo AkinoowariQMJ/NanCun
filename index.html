@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>南村群童 - 乐队首页</title>
+<style>
+    * {margin: 0;padding: 0;box-sizing: border-box;}
+    body {font-family: "微软雅黑", sans-serif;background-color: #f0f2f5;color: #333;}
+
+::selection {
+    background-color: #9333ea; 
+    color: #ffffff;            
+}
+::-moz-selection {
+    background-color: #9333ea; 
+    color: #ffffff;
+}
+
+    nav {background-color: #222;padding: 18px 0;text-align: center;box-shadow: 0 2px 10px rgba(0,0,0,0.1);}
+    nav a {color: white;text-decoration: none;margin: 0 18px;font-size: 17px;padding: 8px 15px;border-radius: 5px;}
+    nav a:hover {background-color: #9333ea; color: #ffffff; transition: all 0.3s;}
+
+    .band-banner {background-color: #333;color: white;text-align: center;padding: 60px 0;background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(img/band-bg.png);background-size: cover;background-position: center;}
+    .band-banner h1 {font-size: 42px;margin-bottom: 15px;letter-spacing: 2px;}
+    .band-banner p {font-size: 18px;opacity: 0.9;}
+
+    .member-container {width: 1000px;margin: 60px auto;display: flex;justify-content: space-between;flex-wrap: wrap;}
+
+    .member-card {width: 23%;background-color: white;border-radius: 10px;box-shadow: 0 5px 15px rgba(0,0,0,0.08);overflow: hidden;cursor: pointer;transition: all 0.4s;}
+    .member-card img {width: 100%;height: 250px;object-fit: cover;transition: all 0.4s;}
+    .member-card .info {padding: 20px;text-align: center;}
+    .member-card .info h3 {font-size: 20px;margin-bottom: 8px;color: #222;transition: all 0.4s;}
+    .member-card .info p {color: #615a6d;font-size: 15px;transition: all 0.4s;}
+
+    .member-card:nth-child(1):hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 25px rgba(46, 125, 50, 0.28);
+        background-color: #f2fdf3;
+    }
+    .member-card:nth-child(1):hover .info h3 {color: #71b676;}
+    .member-card:nth-child(1):hover .info p {color: #71b676;}
+
+    .member-card:nth-child(3):hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 25px rgba(245, 124, 0, 0.28);
+        background-color: #fffbf2;
+    }
+    .member-card:nth-child(3):hover .info h3 {color: #ffb812;}
+    .member-card:nth-child(3):hover .info p {color: #ffb812;}
+
+    .member-card:nth-child(2):hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 25px rgba(21, 101, 192, 0.28);
+        background-color: #f2f7fd;
+    }
+    .member-card:nth-child(2):hover .info h3 {color: #37a5ff;}
+    .member-card:nth-child(2):hover .info p {color: #37a5ff;}
+
+    .member-card:nth-child(4):hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 25px rgba(211, 47, 47, 0.28);
+        background-color: #fef2f2;
+    }
+    .member-card:nth-child(4):hover .info h3 {color: #fa6776;}
+    .member-card:nth-child(4):hover .info p {color: #fa6776;}
+
+
+    .member-card:hover img {transform: scale(1.03);}
+
+    footer {background-color: #222;color: white;text-align: center;padding: 20px 0;margin-top: 60px;}
+    footer p {opacity: 0.8;}
+</style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">乐队首页</a>
+        <a href="guitar.html">吉他手-BKdream</a>
+        <a href="keyboard.html">键盘手/主唱-千羽落斑</a>
+        <a href="bass.html">贝斯手-三更</a>
+        <a href="drum.html">鼓手-秋末菌</a>
+    </nav>
+
+
+    <div class="band-banner">
+        <h1>  -+ - 南村群童 - +-  </h1>
+        <p>“这就是……大少女乐团时代！！”</p>
+    </div>
+
+
+    <div class="member-container">
+        <div class="member-card" onclick="window.location.href='guitar.html'">
+            <img src="img/1.png" alt="吉他手BKdream">
+            <div class="info">
+                <h3>BKdream</h3>
+                <p>吉他手 / 从心所欲</p>
+            </div>
+        </div>
+        <div class="member-card" onclick="window.location.href='keyboard.html'">
+            <img src="img/3.png" alt="键盘手千羽落斑">
+            <div class="info">
+                <h3>千羽落斑</h3>
+                <p>键盘主唱 / 所我音辞</p>
+            </div>
+        </div>
+        <div class="member-card" onclick="window.location.href='bass.html'">
+            <img src="img/2.png" alt="贝斯手三更">
+            <div class="info">
+                <h3>三更</h3>
+                <p>贝斯手 / 逆律终裁</p>
+            </div>
+        </div>
+        <div class="member-card" onclick="window.location.href='drum.html'">
+            <img src="img/4.png" alt="鼓手秋末菌">
+            <div class="info">
+                <h3>秋末菌</h3>
+                <p>鼓手 / 枫林隐者</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 南村群童乐队官网</p>
+    </footer>
+
+    <script>
+
+        let timeDiv = document.createElement('div');
+        timeDiv.style.textAlign = 'center';
+        timeDiv.style.margin = '20px 0';
+        timeDiv.style.fontSize = '15px';
+        timeDiv.style.color = '#666';
+        document.body.insertBefore(timeDiv, document.querySelector('.member-container'));
+
+        function updateTime() {
+            let now = new Date();
+            let year = now.getFullYear();
+            let month = now.getMonth() + 1;
+            let day = now.getDate();
+            let week = ['日','一','二','三','四','五','六'][now.getDay()];
+            let h = now.getHours().toString().padStart(2, '0');
+            let m = now.getMinutes().toString().padStart(2, '0');
+            let s = now.getSeconds().toString().padStart(2, '0');
+            timeDiv.innerHTML = `你醒了？现在已经是${year}年${month}月${day}日 星期${week} ${h}:${m}:${s}了👈(ﾟヮﾟ👈)`;
+        }
+        updateTime();
+        setInterval(updateTime, 1000);
+    </script>
+</body>
+</html>

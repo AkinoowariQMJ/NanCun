@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>南村群童 - 鼓手 - 秋末菌</title>
+    <style>
+        ::selection {background-color: #9333ea;color: #ffffff;}
+    ::-moz-selection {background-color: #9333ea;color: #ffffff;}
+        * {margin: 0;padding: 0;box-sizing: border-box;}
+        body {font-family: "微软雅黑", sans-serif;background-color: #f0f2f5;color: #333;}
+        nav {background-color: #222;padding: 18px 0;text-align: center;box-shadow: 0 2px 10px rgba(0,0,0,0.1);}
+        nav a {color: white;text-decoration: none;margin: 0 12px;font-size: 16px;padding: 8px 12px;border-radius: 5px;}
+        nav a:hover {background-color: #fa6776;transition: all 0.3s;}
+        .detail-container {width: 900px;margin: 50px auto;background-color: white;border-radius: 10px;box-shadow: 0 5px 15px rgba(0,0,0,0.08);padding: 40px;display: flex;}
+        .detail-container .avatar {width: 35%;}
+        .detail-container .avatar img {width: 100%;border-radius: 10px;}
+        .detail-container .intro {width: 65%;padding-left: 30px;}
+        .detail-container .intro h2 {font-size: 32px;margin-bottom: 20px;color: #fa6776;}
+        .detail-container .intro h4 {font-size: 18px;margin: 15px 0;color: #444;}
+        .detail-container .intro p {line-height: 1.8;color: #666;margin-bottom: 10px;}
+        .fold-panel {margin-top: 30px;border: 1px solid #eee;border-radius: 5px;overflow: hidden;}
+        .fold-title {background-color: #f8f8f8;padding: 12px 20px;cursor: pointer;font-weight: bold;display: flex;justify-content: space-between;align-items: center;}
+        .fold-title span:last-child {color: #fa6776;transition: transform 0.3s;}
+        .fold-content {padding: 0 20px;height: 0;overflow: hidden;transition: all 0.3s;}
+        .fold-content.show {padding: 20px;height: auto;}
+        .fold-title span:last-child.show {transform: rotate(180deg);}
+        .back-top {position: fixed;bottom: 50px;right: 50px;width: 45px;height: 45px;background-color: #fa6776;color: white;text-align: center;line-height: 45px;border-radius: 5px;cursor: pointer;display: none;box-shadow: 0 3px 10px rgba(115, 18, 57, 0.3);}
+        footer {background-color: #222;color: white;text-align: center;padding: 20px 0;margin-top: 60px;}
+        footer p {opacity: 0.8;}
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">乐队首页</a>
+        <a href="guitar.html">吉他手-BKdream</a>
+        <a href="bass.html">贝斯手-三更</a>
+        <a href="keyboard.html">键盘手/主唱-千羽落斑</a>
+        <a href="drum.html">鼓手-秋末菌</a>
+    </nav>
+
+    <div class="detail-container">
+        <div class="avatar">
+            <img src="img/drum.png" alt="鼓手秋末菌">
+        </div>
+        <div class="intro">
+            <h2>秋末菌</h2>
+            <h4>乐队职位：鼓手</h4>
+            <p>秋末菌是乐队的节拍灵魂，鼓点强劲有力，是<b>南村群童</b>现场爆发力的来源。</p>
+            <p>擅长多种曲风的鼓点节奏。</p>
+            <p>同时负责南村群童音乐编曲及部分作曲。</p>
+
+            <div class="fold-panel">
+                <div class="fold-title" id="foldBtn">
+                    <span>编曲使用</span>
+                    <span>↓</span>
+                </div>
+                <div class="fold-content" id="foldContent">
+                    <p>FL Studio</p>
+                    <p>Adobe Audition</p>
+                    <p>Synthesizer V Studio 2 Pro</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="back-top" id="backTop">↑</div>
+
+    <footer>
+        <p>© 2026 南村群童乐队官网</p>
+    </footer>
+
+    <script>
+        const foldBtn = document.getElementById('foldBtn');
+        const foldContent = document.getElementById('foldContent');
+        foldBtn.onclick = function() {
+            foldContent.classList.toggle('show');
+            foldBtn.querySelector('span:last-child').classList.toggle('show');
+        }
+        const backTop = document.getElementById('backTop');
+        window.onscroll = function() {
+            let scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+            backTop.style.display = scrollTop > 300 ? 'block' : 'none';
+        }
+        backTop.onclick = function() {
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+    </script>
+</body>
+</html>
